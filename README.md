@@ -2,7 +2,7 @@
 
 **SOC Analyst | Security Monitoring & Incident Response**
 
-GIAC GCIH and GSEC certified, with 3+ years in IT infrastructure. I currently support 24/7 production operations as a Data Center Operations Technician at AWS. I learn by building labs, breaking them, and writing them up the way I'd document a real case: evidence, pivots, IOCs, ATT&CK mapping and the detections I'd write next time.
+GIAC GCIH and GSEC certified, with 3+ years in IT infrastructure. I currently support 24/7 production operations as a Data Center Operations Technician III at AWS. I learn by building labs, breaking them, and writing them up the way I'd document a real case: evidence, pivots, IOCs, ATT&CK mapping and the detections I'd write next time.
 
 Northern Virginia  
 GIAC GCIH · GSEC · GFACT  
