@@ -13,7 +13,7 @@ EEE paper: *An Improved Intrusion Detection System*
 
 | Lab | What it shows |
 | --- | --- |
-| [Hunting three backdoors with nothing but PowerShell](https://github.com/ebrima-jallow/incident-response-labs/tree/main/01-powershell-live-investigation) | Live Windows triage, Run key / service / scheduled task persistence, baseline diffing, process ancestry, decoding `-enc` PowerShell, detection ideas |
+| [Hunting Backdoors on a Live Windows Host with PowerShell](https://github.com/ebrima-jallow/incident-response-labs/tree/main/01-powershell-live-investigation) | Live Windows triage, Run key / service / scheduled task persistence, baseline diffing, process ancestry, decoding `-enc` PowerShell, detection ideas |
 
 All labs: **[incident-response-labs](https://github.com/ebrima-jallow/incident-response-labs)**
 
