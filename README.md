@@ -1,6 +1,6 @@
 # Hi, I'm Ebrima 
 
-**SOC Analyst | Security Monitoring & Incident Response**
+**Security Operations & Incident Response · moving from AWS data center operations into SOC**
 
 GIAC GCIH and GSEC certified, with 3+ years in IT infrastructure. I currently support 24/7 production operations as a Data Center Operations Technician III at AWS. I learn by building labs, breaking them, and writing them up the way I'd document a real case: evidence, pivots, IOCs, ATT&CK mapping and the detections I'd write next time.
 
@@ -26,11 +26,25 @@ All labs: **[incident-response-labs](https://github.com/ebrima-jallow/incident-r
 
 ## Skills
 
-- **Security operations:** alert triage, incident handling, Windows event log analysis, threat hunting, malware triage, IOC identification, MITRE ATT&CK
+**Shown in my repos** (each links to the work):
+
+- **Live Windows triage and persistence hunting:** Run keys, services, scheduled tasks, local accounts, baseline diffing, process ancestry, decoding `-enc` PowerShell ([lab 01](https://github.com/ebrima-jallow/incident-response-labs/tree/main/01-powershell-live-investigation))
+- **IOC documentation and MITRE ATT&CK mapping** ([lab 01](https://github.com/ebrima-jallow/incident-response-labs/tree/main/01-powershell-live-investigation))
+- **Active Directory, Group Policy, DNS and replication troubleshooting** ([AD home lab](https://github.com/ebrima-jallow/Active-directory-home-lab))
+- **PowerShell automation** ([AD lab scripts](https://github.com/ebrima-jallow/Active-directory-home-lab/tree/main/scripts), [toolkit](https://github.com/ebrima-jallow/Powershell-sysadmin-toolkit))
+
+**Used in SANS coursework (SEC504, SEC401) or at work, not yet written up here:**
+
 - **Log sources:** Sysmon, Windows event logs, web access and proxy logs, PCAP
 - **Tools:** Wireshark, Zeek, RITA, Hayabusa, Sysinternals (Autoruns, Procmon), Nmap, Metasploit, Burp Suite
-- **Systems and scripting:** Active Directory, Group Policy, Windows Server, Linux, PowerShell, Python, Bash
+- **Scripting and systems:** Python, Bash, Linux
 - **Networking:** TCP/IP, DNS, DHCP, layer 1/2 troubleshooting, Cisco, Ubiquiti UniFi
+
+## In progress
+
+- Home SIEM lab with tested Sigma, SPL and KQL detections
+- Attack-and-detect lab on the AD domain (Kerberoasting, password spraying, privileged group changes)
+- AWS cloud incident response lab (CloudTrail, GuardDuty)
 
 ## Contact
 
