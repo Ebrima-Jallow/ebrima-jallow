@@ -7,19 +7,30 @@ GIAC GCIH and GSEC certified, with 3+ years in IT infrastructure. I currently su
 Northern Virginia  
 GIAC GCIH · GSEC · GFACT  
 B.Tech Computer Engineering (Minor in Cybersecurity), Delhi Technological University  
-EEE paper: *An Improved Intrusion Detection System*
+IEEE paper: *An Improved Intrusion Detection System*
 
-## Incident response labs
+## Security labs
 
-| Lab | What it shows |
-| --- | --- |
-| [Hunting Backdoors on a Live Windows Host with PowerShell](https://github.com/ebrima-jallow/incident-response-labs/tree/main/01-powershell-live-investigation) | Live Windows triage, Run key / service / scheduled task persistence, baseline diffing, process ancestry, decoding `-enc` PowerShell, detection ideas |
+### [Malware Analysis Lab](https://github.com/ebrima-jallow/malware-analysis-lab)
 
-All labs: **[incident-response-labs](https://github.com/ebrima-jallow/incident-response-labs)**
+Building an isolated lab for taking malware apart, and showing what a SOC would see.
+
+| Write-up | What it covers | Blog |
+| --- | --- | --- |
+| [How to install FLARE-VM on Windows 10](https://github.com/ebrima-jallow/malware-analysis-lab/blob/main/00-lab-setup/part-1-flare-vm.md) | Windows 10 analysis VM, FLARE-VM, Sysmon | [Medium](https://ebrima-jallow.medium.com/how-to-install-flare-vm-on-windows-10-malware-lab-part-1-8e2a90c103aa) |
+| [How to set up INetSim on REMnux](https://github.com/ebrima-jallow/malware-analysis-lab/blob/main/00-lab-setup/part-2-fake-internet.md) | Host-only network, REMnux, a fake internet | [Medium](https://ebrima-jallow.medium.com/how-to-set-up-inetsim-on-remnux-malware-lab-part-2-4b37c3e3cda9) |
+
+### [Incident Response Labs](https://github.com/ebrima-jallow/incident-response-labs)
+
+Investigations written up as cases, each with a kit so you can rebuild it yourself.
+
+| Write-up | What it covers | Blog |
+| --- | --- | --- |
+| [Hunting Backdoors on a Live Windows Host with PowerShell](https://github.com/ebrima-jallow/incident-response-labs/tree/main/01-powershell-live-investigation) | Live Windows triage, persistence hunting, baseline diffing, decoding `-enc` PowerShell | [Medium](https://ebrima-jallow.medium.com/hunting-three-backdoors-on-a-live-windows-host-with-powershell-2495661b1a06) |
 
 ## Infrastructure and automation
 
-| Project | What it shows |
+| Project | What it covers |
 | --- | --- |
 | [Active Directory Home Lab](https://github.com/ebrima-jallow/Active-directory-home-lab) | Two-DC Windows Server 2022 domain, OU design, GPO hardening, replication troubleshooting |
 | [PowerShell Sysadmin Toolkit](https://github.com/ebrima-jallow/Powershell-sysadmin-toolkit) | AD lifecycle, patch compliance, service and disk monitoring scripts |
@@ -34,4 +45,4 @@ All labs: **[incident-response-labs](https://github.com/ebrima-jallow/incident-r
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ebrima-jallow1/)
+[LinkedIn](https://www.linkedin.com/in/ebrima-jallow1/) · [Medium](https://ebrima-jallow.medium.com/)
