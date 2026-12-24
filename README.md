@@ -7,7 +7,7 @@ GIAC GCIH and GSEC certified, with 3+ years in IT infrastructure. I currently su
 Northern Virginia  
 GIAC GCIH · GSEC · GFACT  
 B.Tech Computer Engineering (Minor in Cybersecurity), Delhi Technological University  
-IEEE paper: *An Improved Intrusion Detection System*
+IEEE paper: [*An Improved Intrusion Detection System*](https://ieeexplore.ieee.org/document/10673641)
 
 ## Security labs
 
